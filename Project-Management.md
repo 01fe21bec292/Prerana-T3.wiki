@@ -1,0 +1,1 @@
+![Robot](https://www.softbankrobotics.com/emea/sites/default/files/styles/galleries/public/galleries/NAO_1_0.jpg.webp?itok=IB4jUUFd)
